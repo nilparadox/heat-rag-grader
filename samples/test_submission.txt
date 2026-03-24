@@ -1,0 +1,21 @@
+Question:
+A solid sphere of radius R is initially at temperature Ti. It is suddenly exposed to a fluid at temperature Tinf with convection coefficient h. Derive the condition under which the lumped capacitance approximation is valid, and then obtain the transient temperature response of the sphere under that approximation. Comment on the physical meaning of the Biot number.
+
+Solution:
+For lumped capacitance to be valid, internal conduction resistance must be negligible relative to external convection resistance. This is usually expressed as Bi < 0.1.
+
+Bi = hLc/k
+
+For a sphere, Lc = V/A = (4/3 pi R^3)/(4 pi R^2) = R/3
+
+Hence Bi = hR/(3k)
+
+Under lumped analysis,
+rho*V*cp*dT/dt = -h*A*(T - Tinf)
+
+dT/(T - Tinf) = -(hA/(rho*V*cp)) dt
+
+Integrating,
+(T - Tinf)/(Ti - Tinf) = exp(-(hA/(rho*V*cp)) t)
+
+This gives the transient response. The Biot number measures the ratio of internal conduction resistance to external convection resistance. A small Bi means the body stays nearly uniform in temperature.
